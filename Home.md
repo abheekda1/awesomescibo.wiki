@@ -1,0 +1,15 @@
+Welcome to the AwesomeSciBo wiki!
+
+Here's the list of commands for the bot:
+```
+do be helping: display this help message
+do be roundgen html: send a round to the channel
+do be roundgen html dm: dm a round to you
+do be roundgen pdf: send a pdf round to the channel
+do be roundgen pdf dm: dm a pdf round to you
+do be scoring: start a scoring session
+do be scoring (a/b)(4/10): add points to Team A or Team B
+do be scoring stop: end scoring session and post final points
+do be hits: send the number of rounds generated
+do be servers: send the number of servers this bot is a part of
+```
