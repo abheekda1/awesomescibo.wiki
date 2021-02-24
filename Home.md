@@ -12,4 +12,5 @@ do be scoring (a/b)(4/10): add points to Team A or Team B
 do be scoring stop: end scoring session and post final points
 do be hits: send the number of rounds generated
 do be servers: send the number of servers this bot is a part of
+do be iss: display the current location of the International Space Station on a map
 ```
