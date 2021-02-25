@@ -1,4 +1,3 @@
-## Installation
 There are three ways to install this on your own server: using npm, cloning this repository, or using Docker.
 
 > Note: make sure you have `node` installed  on your system (unless you plan to use Docker). This varies from computer to computer, but make sure you have the right version installed. Generally, versions older than 12.X don't work properly.
