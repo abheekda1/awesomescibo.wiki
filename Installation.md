@@ -29,8 +29,14 @@ cd AwesomeSciBo/bot && npm i
 ```
 node awesomescibo.mjs
 ```
+### Option 3: Docker Hub
+#### Steps
+1) Run command
+```
+docker run -e BOT_TOKEN=[your bot token here] --name awscibo -d adawesomeguy/awscibo
+```
 
-### Option 3: Dockerfile
+### Option 4: Dockerfile
 #### Steps
 1) Clone repo
 ```
