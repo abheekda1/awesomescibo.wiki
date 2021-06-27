@@ -11,7 +11,7 @@ sudo npm i -g awscibo
 ```
 2) Run the command (learn how to get your token [here](https://github.com/ADawesomeguy/AwesomeSciBo/blob/master/README.md#Notes))
 ```
-awscibo [your token here]
+MONGO_URI=[MongoDB URI] TOKEN=[Bot Token] awscibo
 ```
 
 ### Option 2: Clone repository
@@ -27,13 +27,13 @@ cd AwesomeSciBo/bot && npm i
 
 3) Run your bot:
 ```
-node awesomescibo.mjs
+MONGO_URI=[MongoDB URI] TOKEN=[Bot Token] node awesomescibo.js
 ```
 ### Option 3: Docker Hub
 #### Steps
 1) Run command
 ```
-docker run -e BOT_TOKEN=[your bot token here] --name awscibo -d adawesomeguy/awscibo
+docker run -e MONGO_URI=[MongoDB URI] -e TOKEN=[Bot Token] --name awscibo -d adawesomeguy/awscibo
 ```
 
 ### Option 4: Dockerfile
@@ -46,5 +46,5 @@ git clone https://github.com/ADawesomeguy/AwesomeSciBo.git
 ```
 cd AwesomeSciBo
 docker build -t awscibo .
-docker run -e BOT_TOKEN=[your bot token here] --name awscibo -d awscibo
+docker run -e MONGO_URI=[MongoDB URI] -e TOKEN=[Bot Token] --name awscibo -d awscibo
 ```
